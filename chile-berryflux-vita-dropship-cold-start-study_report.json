@@ -862,5 +862,9 @@
       ],
       "conclusion": "L'évaluation de Berryflux Vita sur le marché chilien démontre un fort potentiel clinique pour la rétention d'hydratation et la protection antioxydante, s'alignant bien avec les microclimats secs et l'intense rayonnement UV de la région. Cependant, le modèle de drop-shipping sans stock fait face à des vents contraires importants dus à l'insatisfaction liée à la texture dans les climats secs, à l'ambiguïté réglementaire et aux goulots d'étranglement logistiques liés à la latence d'expédition. L'approche simplifiée « INCI descendant » offre un avantage distinct en matière d'éducation des clients, particulièrement pour les professionnels esthétiques B2B, mais ne parvient pas à surmonter entièrement le scepticisme des consommateurs envers les actifs biotechnologiques sans un soutien éducatif robuste. Les recommandations stratégiques incluent l'optimisation de la texture de l'huile démaquillante pour les environnements à faible humidité, l'établissement de partenariats logistiques locaux pour réduire les délais de livraison et le déploiement de packs complets de données cliniques en espagnol pour bâtir la confiance. Aborder ces facteurs est critique pour convertir la majorité passive actuelle en promoteurs et assurer une croissance durable pour RIMAN Skincare en Amérique latine."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
